@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toolsvista.github.io/webnova-studio/sitemap.xml
